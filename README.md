@@ -30,6 +30,14 @@ Ferramenta de análise de vínculos (grafo) para investigações de OSINT e Thre
 
 Use somente em investigações autorizadas e de acordo com os termos de cada API e com a legislação aplicável.
 
+## Verificação de integridade
+
+Arquivo: Teia-portatil.exe
+SHA-256: bcd923223becdc92aab74cee54fa95e25664b896fff31f325fe6d2e0084d0fab
+
+Para conferir no Windows (PowerShell):
+Get-FileHash .\Teia-portatil.exe -Algorithm SHA256
+
 ## Autor
 
 Thiago Moura
